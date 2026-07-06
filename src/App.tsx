@@ -6,7 +6,7 @@ function App() {
   useEffect(() => {
     const getIp = async () => {
       try {
-        const url=import.meta.env.BASE_URL+"/api/get-ip"
+        const url=import.meta.env.VITE_BASE_URL+"/api/get-ip"
         const res = await fetch(url);
         const data = await res.json();
         setIp(data.ip);
